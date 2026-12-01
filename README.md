@@ -47,8 +47,9 @@ Precisa de JDK 21 e Gradle 8. No IntelliJ: abrir a pasta e rodar `Main.kt`.
 | 11 | Enums | `t11enums` | [docs/11-enums.md](docs/11-enums.md) |
 | 12 | Código assíncrono | `t12assincrono` | [docs/12-assincrono.md](docs/12-assincrono.md) |
 | 13 | Mini projeto: checklist de habilitação | `t13checklist` | [docs/13-mini-projeto-checklist.md](docs/13-mini-projeto-checklist.md) |
+| 14 | Testes unitários | `src/test/kotlin` | [docs/14-testes.md](docs/14-testes.md) |
 
-Próximos: 14 testes.
+
 
 ## Como estudar
 

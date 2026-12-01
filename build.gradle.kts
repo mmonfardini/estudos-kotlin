@@ -12,6 +12,12 @@ repositories {
 dependencies {
     // corrotinas (tópico 12): em Kotlin, async/await é biblioteca, não parte da linguagem
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0")
+    // testes (tópico 14): kotlin.test com o JUnit 5 por baixo
+    testImplementation(kotlin("test"))
+}
+
+tasks.test {
+    useJUnitPlatform()
 }
 
 kotlin {

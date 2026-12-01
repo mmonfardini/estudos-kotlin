@@ -46,8 +46,9 @@ Precisa de JDK 21 e Gradle 8. No IntelliJ: abrir a pasta e rodar `Main.kt`.
 | 10 | Funções como valor | `t10funcoes` | [docs/10-funcoes.md](docs/10-funcoes.md) |
 | 11 | Enums | `t11enums` | [docs/11-enums.md](docs/11-enums.md) |
 | 12 | Código assíncrono | `t12assincrono` | [docs/12-assincrono.md](docs/12-assincrono.md) |
+| 13 | Mini projeto: checklist de habilitação | `t13checklist` | [docs/13-mini-projeto-checklist.md](docs/13-mini-projeto-checklist.md) |
 
-Próximos: 13 mini projeto · 14 testes.
+Próximos: 14 testes.
 
 ## Como estudar
 

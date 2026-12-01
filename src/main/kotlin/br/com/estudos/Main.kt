@@ -6,6 +6,7 @@ import br.com.estudos.t03colecoes.colecoes
 import br.com.estudos.t04classes.classes
 import br.com.estudos.t05interfaces.interfaces
 import br.com.estudos.t06heranca.heranca
+import br.com.estudos.t07generics.generics
 
 // Ponto de entrada. Em Kotlin, main pode ficar solta no arquivo (função de nível superior), sem
 // classe em volta: o compilador gera por trás uma classe chamada MainKt (o nome do arquivo + Kt).
@@ -19,6 +20,7 @@ fun main(args: Array<String>) {
         "04" to ::classes,
         "05" to ::interfaces,
         "06" to ::heranca,
+        "07" to ::generics,
     )
     // sem argumento roda todos; com argumento ("02 03") roda só os pedidos
     val escolhidos = if (args.isEmpty()) topicos.keys.toList() else args.toList()

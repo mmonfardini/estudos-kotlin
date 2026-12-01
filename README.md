@@ -44,8 +44,9 @@ Precisa de JDK 21 e Gradle 8. No IntelliJ: abrir a pasta e rodar `Main.kt`.
 | 08 | Exceções | `t08excecoes` | [docs/08-excecoes.md](docs/08-excecoes.md) |
 | 09 | Recursos que precisam ser fechados | `t09recursos` | [docs/09-recursos.md](docs/09-recursos.md) |
 | 10 | Funções como valor | `t10funcoes` | [docs/10-funcoes.md](docs/10-funcoes.md) |
+| 11 | Enums | `t11enums` | [docs/11-enums.md](docs/11-enums.md) |
 
-Próximos: 11 enums · 12 assíncrono · 13 mini projeto · 14 testes.
+Próximos: 12 assíncrono · 13 mini projeto · 14 testes.
 
 ## Como estudar
 

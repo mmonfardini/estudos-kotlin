@@ -9,6 +9,11 @@ repositories {
     mavenCentral()
 }
 
+dependencies {
+    // corrotinas (tópico 12): em Kotlin, async/await é biblioteca, não parte da linguagem
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0")
+}
+
 kotlin {
     jvmToolchain(21)
 }

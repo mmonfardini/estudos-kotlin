@@ -45,8 +45,9 @@ Precisa de JDK 21 e Gradle 8. No IntelliJ: abrir a pasta e rodar `Main.kt`.
 | 09 | Recursos que precisam ser fechados | `t09recursos` | [docs/09-recursos.md](docs/09-recursos.md) |
 | 10 | Funções como valor | `t10funcoes` | [docs/10-funcoes.md](docs/10-funcoes.md) |
 | 11 | Enums | `t11enums` | [docs/11-enums.md](docs/11-enums.md) |
+| 12 | Código assíncrono | `t12assincrono` | [docs/12-assincrono.md](docs/12-assincrono.md) |
 
-Próximos: 12 assíncrono · 13 mini projeto · 14 testes.
+Próximos: 13 mini projeto · 14 testes.
 
 ## Como estudar
 

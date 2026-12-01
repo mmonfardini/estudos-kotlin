@@ -11,6 +11,7 @@ import br.com.estudos.t08excecoes.excecoes
 import br.com.estudos.t09recursos.recursos
 import br.com.estudos.t10funcoes.funcoes
 import br.com.estudos.t11enums.enums
+import br.com.estudos.t12assincrono.assincrono
 
 // Ponto de entrada. Em Kotlin, main pode ficar solta no arquivo (função de nível superior), sem
 // classe em volta: o compilador gera por trás uma classe chamada MainKt (o nome do arquivo + Kt).
@@ -29,6 +30,7 @@ fun main(args: Array<String>) {
         "09" to ::recursos,
         "10" to ::funcoes,
         "11" to ::enums,
+        "12" to ::assincrono,
     )
     // sem argumento roda todos; com argumento ("02 03") roda só os pedidos
     val escolhidos = if (args.isEmpty()) topicos.keys.toList() else args.toList()

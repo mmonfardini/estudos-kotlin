@@ -41,8 +41,9 @@ Precisa de JDK 21 e Gradle 8. No IntelliJ: abrir a pasta e rodar `Main.kt`.
 | 05 | Interfaces | `t05interfaces` | [docs/05-interfaces.md](docs/05-interfaces.md) |
 | 06 | Herança e tipos selados | `t06heranca` | [docs/06-heranca-e-selados.md](docs/06-heranca-e-selados.md) |
 | 07 | Generics | `t07generics` | [docs/07-generics.md](docs/07-generics.md) |
+| 08 | Exceções | `t08excecoes` | [docs/08-excecoes.md](docs/08-excecoes.md) |
 
-Próximos: 08 exceções · 09 recursos · 10 funções como valor · 11 enums · 12 assíncrono · 13 mini projeto · 14 testes.
+Próximos: 09 recursos · 10 funções como valor · 11 enums · 12 assíncrono · 13 mini projeto · 14 testes.
 
 ## Como estudar
 

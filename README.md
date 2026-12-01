@@ -43,8 +43,9 @@ Precisa de JDK 21 e Gradle 8. No IntelliJ: abrir a pasta e rodar `Main.kt`.
 | 07 | Generics | `t07generics` | [docs/07-generics.md](docs/07-generics.md) |
 | 08 | Exceções | `t08excecoes` | [docs/08-excecoes.md](docs/08-excecoes.md) |
 | 09 | Recursos que precisam ser fechados | `t09recursos` | [docs/09-recursos.md](docs/09-recursos.md) |
+| 10 | Funções como valor | `t10funcoes` | [docs/10-funcoes.md](docs/10-funcoes.md) |
 
-Próximos: 10 funções como valor · 11 enums · 12 assíncrono · 13 mini projeto · 14 testes.
+Próximos: 11 enums · 12 assíncrono · 13 mini projeto · 14 testes.
 
 ## Como estudar
 
